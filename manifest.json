@@ -1,0 +1,21 @@
+{
+    "name":"Kamto",
+    "short_name":"Amon",
+    "start_url":"/",
+    "display":"standalone",
+    "background_color":"#fff",
+    "theme_color":"#fff",
+    "description":"Generez des factures et des devis pour vos clients facilement!",
+    "icons":[
+        {
+            "src":"icons/icon-192.png",
+            "sizes":"192x192",
+            "type":"image/png"
+        },
+        {
+            "src":"icons/icon-512.png",
+            "sizes":"512x512",
+            "type":"image/png"
+        }
+    ]
+}
